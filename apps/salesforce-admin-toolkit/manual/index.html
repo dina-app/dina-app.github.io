@@ -32,7 +32,7 @@
     <header class="intro">
       <span class="chip tertiary-container release-pill">Manual for release 0.9.0</span>
       <h1>Admin Toolkit for Salesforce — User Manual</h1>
-      <p class="lead">How to install the toolkit, launch its apps from the popup, and use each workspace and tool — with 54 screenshots.</p>
+      <p class="lead">How to install the toolkit, launch its apps from the popup, and use each workspace and tool — with 51 screenshots.</p>
       <p class="notice">Screenshots were taken against a Salesforce Developer Edition org; org-identifying values (host, org and user names, IDs, addresses) are replaced with sample values. Salesforce is a trademark of Salesforce, Inc. This extension is not affiliated with, endorsed by, or sponsored by Salesforce.</p>
     </header>
 
@@ -45,15 +45,14 @@
           <li><a href="#force-sheet">3. SheetD</a></li>
           <li><a href="#permission-explorer">4. Permission Explorer</a></li>
           <li><a href="#org-comparison">5. Metadata org comparison</a></li>
-          <li><a href="#org-review">6. Org Review</a></li>
-          <li><a href="#object-schema">7. Object Schema</a></li>
-          <li><a href="#document-folders">8. Document Folders</a></li>
-          <li><a href="#rest-explorer">9. REST Explorer</a></li>
-          <li><a href="#data-export">10. Data Export</a></li>
-          <li><a href="#run-apex">11. Run Apex</a></li>
-          <li><a href="#monitoring">12. Limits &amp; monitoring</a></li>
-          <li><a href="#builtin-manual">13. Built-in manual (EN/JP)</a></li>
-          <li><a href="#release-notes">14. Release notes</a></li>
+          <li><a href="#object-schema">6. Object Schema</a></li>
+          <li><a href="#document-folders">7. Document Folders</a></li>
+          <li><a href="#rest-explorer">8. REST Explorer</a></li>
+          <li><a href="#data-export">9. Data Export</a></li>
+          <li><a href="#run-apex">10. Run Apex</a></li>
+          <li><a href="#monitoring">11. Limits &amp; monitoring</a></li>
+          <li><a href="#builtin-manual">12. Built-in manual (EN/JP)</a></li>
+          <li><a href="#release-notes">13. Release notes</a></li>
         </ol>
       </section>
 
@@ -198,25 +197,8 @@
 
       </section>
 
-      <section id="org-review" aria-labelledby="org-review-title">
-        <h2 id="org-review-title">6. Org Review</h2>
-        <p>A read-only assessment of org health that runs automatically when opened. Each section carries evidence and remediation guidance; the report exports as PDF, Markdown, summary JSON, or evidence JSON.</p>
-        <figure>
-          <img src="img/en/org-review-summary.png" alt="Org Review executive summary" loading="lazy">
-          <figcaption>The completed review with the health scorecard.</figcaption>
-        </figure>
-        <figure>
-          <img src="img/en/org-review-collectors.png" alt="Collector progress" loading="lazy">
-          <figcaption>Every read-only collector that fed the report.</figcaption>
-        </figure>
-        <figure>
-          <img src="img/en/org-review-login-policy.png" alt="Login &amp; session policy (D3)" loading="lazy">
-          <figcaption>Section D3: login, session &amp; authentication policy.</figcaption>
-        </figure>
-      </section>
-
       <section id="object-schema" aria-labelledby="object-schema-title">
-        <h2 id="object-schema-title">7. Object Schema</h2>
+        <h2 id="object-schema-title">6. Object Schema</h2>
         <p>Build an interactive relationship map for any pickable object, then explore every field of every selectable object in the Fields spreadsheet below it.</p>
         <figure>
           <img src="img/en/object-schema-start.png" alt="Object Schema on open" loading="lazy">
@@ -261,7 +243,7 @@
       </section>
 
       <section id="document-folders" aria-labelledby="document-folders-title">
-        <h2 id="document-folders-title">8. Document Folders</h2>
+        <h2 id="document-folders-title">7. Document Folders</h2>
         <p>Browse Salesforce libraries and folders, preview supported files, and download selections as a ZIP that preserves folder paths. Folder selection is recursive; downloads are limited to 500 files and 250 MB and can be canceled mid-run.</p>
         <figure>
           <img src="img/en/document-folders-tree.png" alt="Document folders tree" loading="lazy">
@@ -278,7 +260,7 @@
       </section>
 
       <section id="rest-explorer" aria-labelledby="rest-explorer-title">
-        <h2 id="rest-explorer-title">9. REST Explorer</h2>
+        <h2 id="rest-explorer-title">8. REST Explorer</h2>
         <p>Compose Salesforce REST API requests with endpoint templates, send them against the connected org, and inspect the JSON response. Requests run only when you send them.</p>
         <figure>
           <img src="img/en/rest-api.png" alt="REST request builder" loading="lazy">
@@ -291,7 +273,7 @@
       </section>
 
       <section id="data-export" aria-labelledby="data-export-title">
-        <h2 id="data-export-title">10. Data Export</h2>
+        <h2 id="data-export-title">9. Data Export</h2>
         <p>Run SOQL, SOSL, and GraphQL queries or report exports, preview the result as a CSV grid or JSON, and download it.</p>
         <figure>
           <img src="img/en/data-export.png" alt="Data Export source &amp; query" loading="lazy">
@@ -304,7 +286,7 @@
       </section>
 
       <section id="run-apex" aria-labelledby="run-apex-title">
-        <h2 id="run-apex-title">11. Run Apex</h2>
+        <h2 id="run-apex-title">10. Run Apex</h2>
         <p>Execute anonymous Apex and review the compile result, execution status, and debug output.</p>
         <figure>
           <img src="img/en/run-apex.png" alt="Run Apex editor" loading="lazy">
@@ -313,7 +295,7 @@
       </section>
 
       <section id="monitoring" aria-labelledby="monitoring-title">
-        <h2 id="monitoring-title">12. Limits &amp; monitoring</h2>
+        <h2 id="monitoring-title">11. Limits &amp; monitoring</h2>
         <p>Read-only monitoring pages for the org: API limits with live usage bars, the setup audit trail, login history, and event log files.</p>
         <figure>
           <img src="img/en/limits.png" alt="Org limits" loading="lazy">
@@ -334,7 +316,7 @@
       </section>
 
       <section id="builtin-manual" aria-labelledby="builtin-manual-title">
-        <h2 id="builtin-manual-title">13. Built-in manual (EN/JP)</h2>
+        <h2 id="builtin-manual-title">12. Built-in manual (EN/JP)</h2>
         <p>The extension ships with its own manual in English and Japanese, including per-version release notes. Every page has a language toggle in its header.</p>
         <figure>
           <img src="img/en/builtin-manual.png" alt="Built-in manual overview" loading="lazy">
@@ -347,8 +329,13 @@
       </section>
 
       <section id="release-notes" aria-labelledby="release-notes-title">
-        <h2 id="release-notes-title">14. Release notes</h2>
+        <h2 id="release-notes-title">13. Release notes</h2>
         <p>Recent releases. No release has added new Chrome permissions, host permissions, remote code, telemetry, ads, or third-party data services. The full per-version history ships inside the extension's built-in manual.</p>
+        <h3>0.11.0 (2026-10-11)</h3>
+        <ul>
+          <li>Removed Org Review, the Winter '27 release-note review, and Transaction Timeline. The toolkit now has five apps: DataDock, Org Differences, SheetD, Object Schema, and Permission Explorer, plus the tools.</li>
+          <li>The extension is now open source under the MIT license at <a href="https://github.com/thanglongthieu/admin-toolkit-for-salesforce">github.com/thanglongthieu/admin-toolkit-for-salesforce</a>. No permission was added.</li>
+        </ul>
         <h3>0.9.0 (2026-08-05)</h3>
         <ul>
           <li>Flattened the visible Metadata Admin tree while preserving real source paths, and added compact rows, breadcrumb navigation, visible row actions, and a docked resizable details panel.</li>

@@ -41,44 +41,39 @@ export const SECTIONS = [
     }
   },
   {
-    id: "org-review",
-    en: { title: "6. Org Review", intro: "A read-only assessment of org health that runs automatically when opened. Each section carries evidence and remediation guidance; the report exports as PDF, Markdown, summary JSON, or evidence JSON." },
-    jp: { title: "6. Org Review（組織レビュー）", intro: "ページを開くと自動で実行される読み取り専用の組織健全性アセスメント。各セクションに根拠と改善ガイダンスが付き、PDF・Markdown・サマリー JSON・エビデンス JSON でエクスポートできます。" }
-  },
-  {
     id: "object-schema",
-    en: { title: "7. Object Schema", intro: "Build an interactive relationship map for any pickable object, then explore every field of every selectable object in the Fields spreadsheet below it." },
-    jp: { title: "7. Object Schema（オブジェクトスキーマ）", intro: "選択可能な任意のオブジェクトからインタラクティブなリレーションマップを作成し、その下の Fields スプレッドシートで選択可能な全オブジェクトの全項目を探索できます。" }
+    en: { title: "6. Object Schema", intro: "Build an interactive relationship map for any pickable object, then explore every field of every selectable object in the Fields spreadsheet below it." },
+    jp: { title: "6. Object Schema（オブジェクトスキーマ）", intro: "選択可能な任意のオブジェクトからインタラクティブなリレーションマップを作成し、その下の Fields スプレッドシートで選択可能な全オブジェクトの全項目を探索できます。" }
   },
   {
     id: "document-folders",
-    en: { title: "8. Document Folders", intro: "Browse Salesforce libraries and folders, preview supported files, and download selections as a ZIP that preserves folder paths. Folder selection is recursive; downloads are limited to 500 files and 250 MB and can be canceled mid-run." },
-    jp: { title: "8. ドキュメントフォルダー", intro: "Salesforce のライブラリとフォルダーを参照し、対応ファイルをプレビューし、フォルダーパスを保持した ZIP として選択内容をダウンロードできます。フォルダー選択は再帰的で、500 ファイル・250 MB まで、実行中にキャンセルできます。" }
+    en: { title: "7. Document Folders", intro: "Browse Salesforce libraries and folders, preview supported files, and download selections as a ZIP that preserves folder paths. Folder selection is recursive; downloads are limited to 500 files and 250 MB and can be canceled mid-run." },
+    jp: { title: "7. ドキュメントフォルダー", intro: "Salesforce のライブラリとフォルダーを参照し、対応ファイルをプレビューし、フォルダーパスを保持した ZIP として選択内容をダウンロードできます。フォルダー選択は再帰的で、500 ファイル・250 MB まで、実行中にキャンセルできます。" }
   },
   {
     id: "rest-explorer",
-    en: { title: "9. REST Explorer", intro: "Compose Salesforce REST API requests with endpoint templates, send them against the connected org, and inspect the JSON response. Requests run only when you send them." },
-    jp: { title: "9. REST Explorer", intro: "エンドポイントテンプレートで Salesforce REST API リクエストを組み立て、接続中の組織に送信し、JSON レスポンスを確認できます。リクエストはあなたが送信したときだけ実行されます。" }
+    en: { title: "8. REST Explorer", intro: "Compose Salesforce REST API requests with endpoint templates, send them against the connected org, and inspect the JSON response. Requests run only when you send them." },
+    jp: { title: "8. REST Explorer", intro: "エンドポイントテンプレートで Salesforce REST API リクエストを組み立て、接続中の組織に送信し、JSON レスポンスを確認できます。リクエストはあなたが送信したときだけ実行されます。" }
   },
   {
     id: "data-export",
-    en: { title: "10. Data Export", intro: "Run SOQL, SOSL, and GraphQL queries or report exports, preview the result as a CSV grid or JSON, and download it." },
-    jp: { title: "10. データエクスポート", intro: "SOQL・SOSL・GraphQL クエリやレポートエクスポートを実行し、CSV グリッドまたは JSON でプレビューしてダウンロードできます。" }
+    en: { title: "9. Data Export", intro: "Run SOQL, SOSL, and GraphQL queries or report exports, preview the result as a CSV grid or JSON, and download it." },
+    jp: { title: "9. データエクスポート", intro: "SOQL・SOSL・GraphQL クエリやレポートエクスポートを実行し、CSV グリッドまたは JSON でプレビューしてダウンロードできます。" }
   },
   {
     id: "run-apex",
-    en: { title: "11. Run Apex", intro: "Execute anonymous Apex and review the compile result, execution status, and debug output." },
-    jp: { title: "11. Apex 実行", intro: "匿名 Apex を実行し、コンパイル結果・実行ステータス・デバッグ出力を確認できます。" }
+    en: { title: "10. Run Apex", intro: "Execute anonymous Apex and review the compile result, execution status, and debug output." },
+    jp: { title: "10. Apex 実行", intro: "匿名 Apex を実行し、コンパイル結果・実行ステータス・デバッグ出力を確認できます。" }
   },
   {
     id: "monitoring",
-    en: { title: "12. Limits & monitoring", intro: "Read-only monitoring pages for the org: API limits with live usage bars, the setup audit trail, login history, and event log files." },
-    jp: { title: "12. 制限値とモニタリング", intro: "組織の読み取り専用モニタリングページ：使用量バー付きの API 制限、設定変更履歴、ログイン履歴、イベントログファイル。" }
+    en: { title: "11. Limits & monitoring", intro: "Read-only monitoring pages for the org: API limits with live usage bars, the setup audit trail, login history, and event log files." },
+    jp: { title: "11. 制限値とモニタリング", intro: "組織の読み取り専用モニタリングページ：使用量バー付きの API 制限、設定変更履歴、ログイン履歴、イベントログファイル。" }
   },
   {
     id: "builtin-manual",
-    en: { title: "13. Built-in manual (EN/JP)", intro: "The extension ships with its own manual in English and Japanese, including per-version release notes. Every page has a language toggle in its header." },
-    jp: { title: "13. 内蔵マニュアル（英語/日本語）", intro: "拡張機能には英語・日本語の内蔵マニュアルとバージョンごとのリリースノートが同梱されています。各ページのヘッダーに言語切り替えがあります。" }
+    en: { title: "12. Built-in manual (EN/JP)", intro: "The extension ships with its own manual in English and Japanese, including per-version release notes. Every page has a language toggle in its header." },
+    jp: { title: "12. 内蔵マニュアル（英語/日本語）", intro: "拡張機能には英語・日本語の内蔵マニュアルとバージョンごとのリリースノートが同梱されています。各ページのヘッダーに言語切り替えがあります。" }
   }
 ];
 
@@ -124,18 +119,6 @@ export const SCENES = {
   "force-sheet-download-dialog": S("force-sheet", "Workspace download dialog", "Export a file or folder as CSV or Excel.", "ワークスペースのダウンロードダイアログ", "ファイルやフォルダーを CSV / Excel でエクスポート。"),
 
   // ── Org Review ──
-  "org-review-summary": S("org-review", "Org Review executive summary", "The completed review with the health scorecard.", "Org Review のエグゼクティブサマリー", "健全性スコアカード付きの完了済みレビュー。"),
-  "org-review-collectors": S("org-review", "Collector progress", "Every read-only collector that fed the report.", "コレクターの進捗", "レポートに寄与した読み取り専用コレクター。"),
-  "org-review-scope": S("org-review", "Scope & provenance (A)", "Section A: scope and provenance.", "対象範囲と実行情報（A）", "セクション A：対象範囲と実行情報。"),
-  "org-review-scorecard": S("org-review", "Health scorecard (A2)", "Section A2: executive health scorecard.", "ヘルススコアカード（A2）", "セクション A2：ヘルススコアカード。"),
-  "org-review-admin-overview": S("org-review", "Admin overview (A3)", "Section A3: admin overview.", "管理者概要（A3）", "セクション A3：管理者概要。"),
-  "org-review-feature-catalog": S("org-review", "Feature catalog (B)", "Section B: feature catalog.", "機能カタログ（B）", "セクション B：機能カタログ。"),
-  "org-review-data-model": S("org-review", "Data model (C)", "Section C: data model and object limits.", "データモデル（C）", "セクション C：データモデルとオブジェクト制限。"),
-  "org-review-dimensions": S("org-review", "Assessment dimensions (D)", "Section D: assessment dimensions.", "評価ディメンション（D）", "セクション D：評価ディメンション。"),
-  "org-review-security": S("org-review", "Security & trust deep-dive (D2)", "Section D2: security and trust.", "セキュリティ & トラスト詳細（D2）", "セクション D2：セキュリティとトラスト。"),
-  "org-review-login-policy": S("org-review", "Login & session policy (D3)", "Section D3: login, session & authentication policy.", "ログイン・セッションポリシー（D3）", "セクション D3：ログイン・セッション・認証ポリシー。"),
-  "org-review-checklist": S("org-review", "Review checklist (E)", "Section E: review checklist.", "レビューチェックリスト（E）", "セクション E：レビューチェックリスト。"),
-  "org-review-remediation": S("org-review", "Remediation roadmap (F)", "Section F: remediation roadmap.", "改善ロードマップ（F）", "セクション F：改善ロードマップ。"),
 
   // ── Object Schema ──
   "object-schema-start": S("object-schema", "Object Schema on open", "Controls plus the all-objects Fields sheet.", "起動直後の Object Schema", "コントロールと全オブジェクトの Fields シート。"),
@@ -198,9 +181,13 @@ export const SCENES = {
 
 export const RELEASE_NOTES = {
   en: {
-    title: "14. Release notes",
+    title: "13. Release notes",
     intro: "Recent releases. No release has added new Chrome permissions, host permissions, remote code, telemetry, ads, or third-party data services. The full per-version history ships inside the extension's built-in manual.",
     versions: [
+      ["0.11.0 (2026-10-11)", [
+        "Removed Org Review, the Winter '27 release-note review, and Transaction Timeline. The toolkit now has five apps: DataDock, Org Differences, SheetD, Object Schema, and Permission Explorer, plus the tools.",
+        "The extension is now open source under the MIT license at <a href=\"https://github.com/thanglongthieu/admin-toolkit-for-salesforce\">github.com/thanglongthieu/admin-toolkit-for-salesforce</a>. No permission was added."
+      ]],
       ["0.9.0 (2026-08-05)", [
         "Flattened the visible Metadata Admin tree while preserving real source paths, and added compact rows, breadcrumb navigation, visible row actions, and a docked resizable details panel.",
         "Added read-only comparison between signed-in Salesforce orgs with difference filters, tree badges, folder counts, and side-by-side source review.",
@@ -234,9 +221,13 @@ export const RELEASE_NOTES = {
     ]
   },
   jp: {
-    title: "14. リリースノート",
+    title: "13. リリースノート",
     intro: "最近のリリースの概要です。いずれのリリースでも、新しい Chrome 権限・ホスト権限・リモートコード・テレメトリー・広告・サードパーティのデータサービスは追加されていません。完全なバージョン別履歴は内蔵マニュアルに同梱されています。",
     versions: [
+      ["0.11.0（2026-10-11）", [
+        "Org Review、Winter '27 リリースノートレビュー、Transaction Timeline を削除。アプリは DataDock、Org Differences、SheetD、Object Schema、Permission Explorer の 5 つとツール群になりました。",
+        "拡張機能を MIT ライセンスのオープンソースとして公開：<a href=\"https://github.com/thanglongthieu/admin-toolkit-for-salesforce\">github.com/thanglongthieu/admin-toolkit-for-salesforce</a>。権限の追加はありません。"
+      ]],
       ["0.9.0（2026-08-05）", [
         "実際のソースパスを保持したまま Metadata Admin の表示ツリーをフラット化し、コンパクトな行、パンくず、見える行アクション、ドッキング式でサイズ変更可能な詳細パネルを追加。",
         "ログイン済み Salesforce 組織間の読み取り専用比較を追加。差分フィルター、ツリーバッジ、フォルダー別件数、左右並列のソース確認に対応。",

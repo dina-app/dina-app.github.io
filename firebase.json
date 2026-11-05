@@ -58,6 +58,13 @@
         ]
       }
     ],
+    "redirects": [
+      {
+        "source": "/apps/salesforce-admin-toolkit/PRIVACY_POLICY",
+        "destination": "/apps/salesforce-admin-toolkit/PRIVACY_POLICY.html",
+        "type": 301
+      }
+    ],
     "rewrites": [
       {
         "source": "/api/support/**",

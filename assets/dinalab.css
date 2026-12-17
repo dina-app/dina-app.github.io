@@ -1592,6 +1592,31 @@ footer.footer,
   margin-bottom: 0;
 }
 
+.article-table {
+  margin: 24px 0;
+  overflow-x: auto;
+}
+
+.article-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.article-table th,
+.article-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  color: var(--ink-soft);
+}
+
+.article-table th {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .article-next {
   margin-top: 54px;
   padding-top: 26px;

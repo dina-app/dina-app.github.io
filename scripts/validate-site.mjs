@@ -55,6 +55,7 @@ const primaryPages = [
   "apps/salesforce-agentic-bot/index.html",
   "apps/salesforce-agentic-bot/PRIVACY_POLICY.html",
   "blog/index.html",
+  "blog/salesforce-client-credentials-server-to-server/index.html",
   "blog/salesforce-org-review-before-release/index.html",
   "blog/safer-salesforce-bulk-data-updates/index.html",
   "blog/ai-salesforce-without-sharing-credentials/index.html",
